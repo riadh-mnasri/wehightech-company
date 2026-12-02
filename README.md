@@ -2,7 +2,7 @@
 
 [WeHighTech](https://wehightech.com) accompagne les équipes qui conçoivent et font évoluer des systèmes critiques, avec des prestations de tech lead, d’architecture logicielle et d’intégration de l’IA.
 
-Le site présente en français et en anglais les services, les études de cas client et les moyens de prendre contact. Les études de cas couvrent notamment l’assurance-crédit chez Cartan Trade et le risque de contrepartie chez Société Générale.
+Le site présente en français et en anglais les services, les études de cas, les références clients et les moyens de prendre contact. Les études de cas couvrent notamment l’assurance-crédit chez Cartan Trade et le risque de contrepartie chez Société Générale.
 
 ## Démarrage local
 

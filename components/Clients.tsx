@@ -24,6 +24,7 @@ const content: Record<Lang, {
     statement: "Des entreprises leaders font confiance à WeHighTech pour leurs projets critiques.",
     cta: "Rejoignez-les →",
     clients: [
+      { name: "Cartan Trade", sector: "Assurance-crédit", initial: "CT" },
       { name: "Société Générale", sector: "Finance & Banque", initial: "SG" },
       { name: "BNP Paribas", sector: "Finance & Banque", initial: "BNP" },
       { name: "Caisse d'Épargne", sector: "Finance & Banque", initial: "CE" },
@@ -47,6 +48,7 @@ const content: Record<Lang, {
     statement: "Leading companies trust WeHighTech with their mission-critical projects.",
     cta: "Join them →",
     clients: [
+      { name: "Cartan Trade", sector: "Trade credit insurance", initial: "CT" },
       { name: "Société Générale", sector: "Finance & Banking", initial: "SG" },
       { name: "BNP Paribas", sector: "Finance & Banking", initial: "BNP" },
       { name: "Caisse d'Épargne", sector: "Finance & Banking", initial: "CE" },
