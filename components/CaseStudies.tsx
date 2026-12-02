@@ -29,7 +29,16 @@ const content: Record<Lang, { eyebrow: string; heading: [string, string]; sub: s
     labels: { challenge: "Contexte", approach: "Approche", outcome: "Résultat" },
     cases: [
       {
-        icon: Landmark, client: "Société Générale", sector: "Finance & Banque", period: "2024 - en cours",
+        icon: Landmark, client: "Cartan Trade", sector: "Assurance-crédit", period: "Depuis août 2026",
+        title: "Plateforme de gestion du risque en assurance-crédit",
+        challenge: "Traduire les règles de l’assurance-crédit en modèles de calcul du risque de défaut.",
+        approach: "Conception de l’architecture full-stack en Kotlin sur Google Cloud Platform, en collaboration avec les équipes métier et techniques.",
+        outcome: "Intégration des API Claude pour assister l’évaluation du risque et automatiser des étapes du processus de décision.",
+        tags: ["Kotlin", "Google Cloud", "Claude API"],
+        color: "from-blue-500/10 to-transparent", border: "border-blue-500/20 hover:border-blue-400/40", tag: "text-blue-400",
+      },
+      {
+        icon: Landmark, client: "Société Générale", sector: "Finance & Banque", period: "Jan. 2024 – août 2026",
         title: "Moteur de risque de contrepartie",
         challenge: "Calculer en temps réel des métriques critiques de risque de contrepartie, dans un environnement bancaire fortement régulé, sur des volumes de données massifs.",
         approach: "Conception et déploiement d'un écosystème de microservices cloud-native sur Azure & Kubernetes, traitement des flux via Apache Spark et Kafka, optimisation algorithmique du traitement, TDD/BDD et Clean Code, CI/CD automatisé (GitHub/Jenkins). Intégration pionnière d'outils IA (GitHub Copilot, Claude) dans l'équipe.",
@@ -91,7 +100,16 @@ const content: Record<Lang, { eyebrow: string; heading: [string, string]; sub: s
     labels: { challenge: "Context", approach: "Approach", outcome: "Outcome" },
     cases: [
       {
-        icon: Landmark, client: "Société Générale", sector: "Finance & Banking", period: "2024 - ongoing",
+        icon: Landmark, client: "Cartan Trade", sector: "Trade credit insurance", period: "Since August 2026",
+        title: "Trade credit risk platform",
+        challenge: "Translate credit insurance rules into models that calculate default risk.",
+        approach: "Design the full-stack architecture in Kotlin on Google Cloud Platform with business and engineering teams.",
+        outcome: "Integrated the Claude APIs to support risk assessment and automate steps in the decision process.",
+        tags: ["Kotlin", "Google Cloud", "Claude API"],
+        color: "from-blue-500/10 to-transparent", border: "border-blue-500/20 hover:border-blue-400/40", tag: "text-blue-400",
+      },
+      {
+        icon: Landmark, client: "Société Générale", sector: "Finance & Banking", period: "Jan 2024 – Aug 2026",
         title: "Counterparty risk engine",
         challenge: "Compute critical counterparty risk metrics in real time, in a heavily regulated banking environment, at massive data scale.",
         approach: "Designed and deployed a cloud-native microservices ecosystem on Azure & Kubernetes, processing data streams via Apache Spark and Kafka, algorithmic performance tuning, TDD/BDD and Clean Code, automated CI/CD (GitHub/Jenkins). Pioneered AI tooling (GitHub Copilot, Claude) adoption within the team.",
