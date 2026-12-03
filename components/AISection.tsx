@@ -10,6 +10,8 @@ const content: Record<Lang, {
   sub: string;
   kpis: { val: string; label: string }[];
   capabilities: { title: string; desc: string }[];
+  resourcesHeading: string;
+  resources: { title: string; desc: string; href: string }[];
   cta: string;
 }> = {
   fr: {
@@ -30,6 +32,11 @@ const content: Record<Lang, {
       { title: "Prédiction & Forecasting", desc: "Anticipez les tendances, optimisez les stocks avec des modèles prédictifs sur mesure." },
       { title: "Automatisation cognitive", desc: "Transformez vos processus répétitifs en workflows intelligents pilotés par l'IA." },
     ],
+    resourcesHeading: "Ressources publiques de Riadh MNASRI",
+    resources: [
+      { title: "Agent Studio", desc: "Console web locale pour lancer et suivre les sessions Codex et Claude Code, avec historique des tâches et sauvegarde du contexte de projet.", href: "https://github.com/riadh-mnasri/agent-studio" },
+      { title: "Formation pratique Claude Code", desc: "Parcours pratique du ticket Kotlin aux tests, complété par un atelier RAG Java et un exemple MCP sur des données fictives.", href: "https://github.com/riadh-mnasri/formation-claude" },
+    ],
     cta: "Démarrer votre projet IA →",
   },
   en: {
@@ -49,6 +56,11 @@ const content: Record<Lang, {
       { title: "Computer vision", desc: "Detection, classification and automated quality control through real-time image analysis." },
       { title: "Prediction & forecasting", desc: "Anticipate trends and optimize stock with tailored predictive models." },
       { title: "Cognitive automation", desc: "Turn repetitive processes into intelligent, AI-driven workflows." },
+    ],
+    resourcesHeading: "Public resources by Riadh MNASRI",
+    resources: [
+      { title: "Agent Studio", desc: "A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving.", href: "https://github.com/riadh-mnasri/agent-studio" },
+      { title: "Hands-on Claude Code Training", desc: "A hands-on course from a Kotlin ticket to tests, with a Java RAG lab and an MCP example using fictitious data.", href: "https://github.com/riadh-mnasri/formation-claude" },
     ],
     cta: "Start your AI project →",
   },
@@ -133,6 +145,20 @@ export default function AISection({ lang }: { lang: Lang }) {
               <p className="text-[12px] text-[#8A8AA0] leading-relaxed font-light">{c.desc}</p>
             </motion.div>
           ))}
+        </div>
+
+        <div className="mb-12">
+          <h3 className="mb-4 text-xl font-bold text-white">{t.resourcesHeading}</h3>
+          <ul className="grid gap-4 md:grid-cols-2">
+            {t.resources.map((resource) => (
+              <li key={resource.href} className="rounded-xl border border-white/10 p-5">
+                <a href={resource.href} className="font-semibold text-[#BEFF47] underline-offset-4 hover:underline">
+                  {resource.title}
+                </a>
+                <p className="mt-2 text-sm leading-relaxed text-[#8A8AA0]">{resource.desc}</p>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <motion.a
