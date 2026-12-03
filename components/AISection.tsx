@@ -36,6 +36,7 @@ const content: Record<Lang, {
     resources: [
       { title: "Agent Studio", desc: "Console web locale pour lancer et suivre les sessions Codex et Claude Code, avec historique des tâches et sauvegarde du contexte de projet.", href: "https://github.com/riadh-mnasri/agent-studio" },
       { title: "Formation pratique Claude Code", desc: "Parcours pratique du ticket Kotlin aux tests, complété par un atelier RAG Java et un exemple MCP sur des données fictives.", href: "https://github.com/riadh-mnasri/formation-claude" },
+      { title: "Terraform Change Review", desc: "Exemple de revue de plans Terraform en CI et dans Claude Code. Les constats sont produits par des règles déterministes et consultables via MCP en lecture seule.", href: "https://github.com/riadh-mnasri/terraform-change-review" },
     ],
     cta: "Démarrer votre projet IA →",
   },
@@ -61,6 +62,7 @@ const content: Record<Lang, {
     resources: [
       { title: "Agent Studio", desc: "A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving.", href: "https://github.com/riadh-mnasri/agent-studio" },
       { title: "Hands-on Claude Code Training", desc: "A hands-on course from a Kotlin ticket to tests, with a Java RAG lab and an MCP example using fictitious data.", href: "https://github.com/riadh-mnasri/formation-claude" },
+      { title: "Terraform Change Review", desc: "An example of Terraform plan review in CI and Claude Code. Deterministic rules produce findings that can be inspected through read-only MCP tools.", href: "https://github.com/riadh-mnasri/terraform-change-review" },
     ],
     cta: "Start your AI project →",
   },
@@ -149,7 +151,7 @@ export default function AISection({ lang }: { lang: Lang }) {
 
         <div className="mb-12">
           <h3 className="mb-4 text-xl font-bold text-white">{t.resourcesHeading}</h3>
-          <ul className="grid gap-4 md:grid-cols-2">
+          <ul className="grid gap-4 md:grid-cols-3">
             {t.resources.map((resource) => (
               <li key={resource.href} className="rounded-xl border border-white/10 p-5">
                 <a href={resource.href} className="font-semibold text-[#BEFF47] underline-offset-4 hover:underline">

@@ -4,7 +4,7 @@
 
 Le site présente en français et en anglais les services, les études de cas, les références clients et les moyens de prendre contact. Les études de cas couvrent notamment l’assurance-crédit chez Cartan Trade et le risque de contrepartie chez Société Générale.
 
-La section IA présente deux ressources publiques de Riadh MNASRI, Agent Studio et sa formation pratique Claude Code.
+La section IA présente des ressources publiques de Riadh MNASRI, dont Agent Studio, sa formation pratique Claude Code et Terraform Change Review.
 
 ## Démarrage local
 
